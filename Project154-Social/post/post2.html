@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Behind the Scenes - Our Team - Social Networks</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* All styles above, as in post1.html */
+        .post-page-content {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            padding: 40px;
+            margin-top: 50px;
+            margin-bottom: 50px;
+        }
+        .post-page-content img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .post-page-content h2 {
+            font-size: 2.8em;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .post-page-content .post-meta {
+            text-align: center;
+            color: #666;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+        .post-page-content .post-meta i {
+            margin-right: 8px;
+            color: var(--primary-color);
+        }
+        .post-page-content p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        .post-page-content h3 {
+            font-size: 2em;
+            color: var(--dark-color);
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+        .post-page-content ul {
+            list-style: disc;
+            margin-left: 20px;
+            margin-bottom: 20px;
+            font-size: 1.05em;
+            line-height: 1.7;
+        }
+        .back-to-blog {
+            display: inline-block;
+            margin-top: 30px;
+            background-color: var(--dark-color);
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+        .back-to-blog:hover {
+            background-color: #555;
+        }
+        /* Responsiveness for the post page */
+        @media (max-width: 768px) {
+            .post-page-content {
+                padding: 25px;
+            }
+            .post-page-content h2 {
+                font-size: 2em;
+            }
+            .post-page-content .post-meta {
+                font-size: 1em;
+            }
+            .post-page-content p, .post-page-content ul {
+                font-size: 0.95em;
+            }
+            .post-page-content h3 {
+                font-size: 1.6em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="../index.html" style="color:white; text-decoration:none;">Our Social Networks</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="../index.html#facebook">Facebook</a></li>
+                    <li><a href="../index.html#instagram">Instagram</a></li>
+                    <li><a href="../index.html#twitter">Twitter</a></li>
+                    <li><a href="../index.html#linkedin">LinkedIn</a></li>
+                    <li><a href="../index.html#latest-posts">Posts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container post-page-content">
+            <img src="https://picsum.photos/800/400?random=11" alt="Image for post 'Behind the Scenes - Our Team'">
+            <h2>Behind the Scenes - Our Team</h2>
+            <div class="post-meta">
+                <span><i class="fas fa-calendar-alt"></i> December 08, 2023</span>
+                <span><i class="fab fa-instagram"></i> Instagram</span>
+                <span><i class="fas fa-user"></i> Marketing Team</span>
+            </div>
+            <p>We want to take you on a short behind-the-scenes tour and introduce you to the fantastic people who stand behind everything we do! Our team is the heart and soul of our company, and their passion and dedication make everything possible.</p>
+
+            <p>From early morning hours to late at night, every team member contributes unique talent and energy. We believe in collaboration, innovation, and, of course, having fun while we work!</p>
+
+            <h3>Meet some of our team members:</h3>
+            <ul>
+                <li>**Ana, Lead Designer:** The creative mind behind all our visual solutions.</li>
+                <li>**Marko, Chief Engineer:** The coding master and architect of our platforms.</li>
+                <li>**Jelena, Community Manager:** Our voice on social media, always ready to help.</li>
+                <li>**Petar, Marketing Strategist:** The man with ideas who guides us through the digital world.</li>
+            </ul>
+
+            <p>We are proud of the culture we've built and of every individual who contributes to our shared success. We want you to know that behind every product and every post stands a team that loves what they do.</p>
+            <p>Follow us on Instagram for more exclusive photos and stories about our team!</p>
+
+            <a href="../index.html#latest-posts" class="back-to-blog"><i class="fas fa-arrow-left"></i> Back to Posts</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Social Networks. All rights reserved.</p>
+            <div class="footer-social-icons">
+                <a href="https://www.facebook.com/yourprofileaddress" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/yourprofileaddress" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com/yourprofileaddress" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.linkedin.com/in/yourprofileaddress" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTopBtn" title="Back to Top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="../script.js"></script>
+</body>
+</html>
